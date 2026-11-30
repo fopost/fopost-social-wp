@@ -23,6 +23,8 @@ Any other second argument to `__()`, `_e()`, `esc_html__()`, `esc_html_e()`, `_n
 
 **This plugin never calls a FoPost service.** It publishes to the social platforms with the site owner's own credentials. Anything that talks to `api.fopost.com` belongs in the separate `fopost/wordpress` plugin.
 
+**Not published on WordPress.org (decided 29 Nov 2026).** Two FoPost plugins that both post to social networks confuse users, and per-network developer apps are too hard for non-technical site owners. The `fopost` plugin is the only FoPost plugin for WordPress users; this one stays on GitHub for developers. Do not submit it, and do not push it into the old `owlstack` listing.
+
 ---
 
 ## Tool Usage
